@@ -120,12 +120,12 @@
       "script_link": "https://github.com/armbian/configng/blob/main/.github/workflows/maintenance-community-welcome-issue.yml",
       "filelength": 1053,
       "edited": "2026-01-16T15:54:14.000Z",
-      "executed": "2026-12-21T22:14:15Z",
+      "executed": "2026-12-23T20:56:26Z",
       "last_run_status": "success",
       "retry_count": 0,
-      "total_run_time_seconds": 32,
-      "last_run_duration_seconds": 32,
-      "total_runs": 3,
+      "total_run_time_seconds": 31,
+      "last_run_duration_seconds": 31,
+      "total_runs": 4,
       "cron_schedule": null
     },
     {
@@ -300,11 +300,11 @@
       "script_link": "https://github.com/armbian/configng/blob/main/.github/workflows/maintenance-watchdog.yml",
       "filelength": 1676,
       "edited": "2026-05-13T16:37:21.000Z",
-      "executed": "2026-12-23T17:19:39Z",
+      "executed": "2026-12-23T22:03:54Z",
       "last_run_status": "success",
       "retry_count": 0,
-      "total_run_time_seconds": 11,
-      "last_run_duration_seconds": 11,
+      "total_run_time_seconds": 31,
+      "last_run_duration_seconds": 31,
       "total_runs": 10,
       "cron_schedule": "every 15 minutes"
     }
